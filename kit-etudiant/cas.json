@@ -1,0 +1,12 @@
+{
+  "declarations": {
+    "d1": ["Rive", "J’ai remplacé Nord par Est."],
+    "d2": ["Mer", "J’ai lu Est après la correction."],
+    "d3": ["Rive", "Je n’ai rien changé."]
+  },
+  "propositions": [
+    {"auteur":"Rive", "reference":"d1", "extrait":"J’ai remplacé Nord par Est."},
+    {"auteur":"Rive", "reference":"d1", "extrait":"J’ai remplacé Nord par Sud."},
+    {"auteur":"Mer", "reference":"d2", "extrait":"J’ai lu Est après la correction."}
+  ]
+}

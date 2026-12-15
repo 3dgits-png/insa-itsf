@@ -1,0 +1,10 @@
+Nuit A · Dossier fictif
+Qui dit avoir modifié la ligne du journal ? Retrouvez ses mots exacts. Le relevé original est indisponible.
+Journal publié · 2 h 10, pulsar au Sud.
+d1 · Lune · J’ai aligné la ligne sur le Sud. La copie de Ciel est ancienne.
+d2 · Ciel · Ma copie datée d’avant la mise à jour indique Est.
+d3 · Onde · Mon relevé indique Nord. La direction me l’a confirmé.
+d4 · Aube · Je n’étais pas de garde à cette heure.
+d5 · Nuit · J’ai vu le journal au Sud après la mise à jour.
+d6 · Lune · Je n’ai fait que relire le document.
+d7 · Onde · Je maintiens Nord, je n’ai que cette copie.

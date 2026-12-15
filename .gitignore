@@ -1,0 +1,13 @@
+.DS_Store
+__pycache__/
+*.pyc
+.env*
+.venv/
+*.zip
+*.gguf
+*.gguf.partial
+trace-*.json
+derniere-*.json
+essais.json
+nuit-b.txt
+rejeu-nuit-b.json
